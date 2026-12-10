@@ -1,0 +1,13 @@
+{
+  "name": "api-oly",
+  "version": "1.0.0",
+  "description": "API do app OLY",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemon": "^3.1.14"
+  }
+}
